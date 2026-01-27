@@ -2,8 +2,12 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>My Portfolio</title>
+    <title>Rohit Tirkey | Portfolio</title>
+
+    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 <body>
@@ -11,9 +15,18 @@
 <!-- HERO SECTION -->
 <section class="hero">
     <div class="hero-content">
-        <img src="{{ url_for('static', filename='images/myphoto.jpeg') }}" class="profile-img">
+        <img src="{{ url_for('static', filename='images/myphoto.jpeg') }}" class="profile-img" alt="Profile Photo">
         <h1>Rohit Tirkey</h1>
         <p>Python & Flask Developer | Fresher</p>
+
+        <!-- RESUME BUTTON -->
+        <div class="resume-btn-wrapper">
+            <a href="{{ url_for('static', filename='resume/resume.pdf') }}"
+               download
+               class="resume-btn">
+                Download Resume
+            </a>
+        </div>
     </div>
 </section>
 
@@ -83,7 +96,7 @@
 <section class="section contact-section">
     <h2>Get In Touch</h2>
     <p class="contact-subtitle">
-        Have a project, question, or opportunity?  
+        Have a project, question, or opportunity?<br>
         Feel free to reach out — I’d love to connect.
     </p>
 
@@ -97,15 +110,32 @@
         <div class="contact-card">
             <h3>GitHub</h3>
             <p>View my projects</p>
-            <a href="https://github.com/yourusername" target="_blank" class="contact-link">Visit GitHub</a>
+            <a href="https://github.com/yourusername" target="_blank" class="contact-link">
+                Visit GitHub
+            </a>
         </div>
 
         <div class="contact-card">
             <h3>LinkedIn</h3>
             <p>Let’s connect professionally</p>
-            <a href="https://linkedin.com/in/yourusername" target="_blank" class="_
+            <a href="https://linkedin.com/in/yourusername" target="_blank" class="contact-link">
+                Visit LinkedIn
+            </a>
+        </div>
 
+        <div class="contact-card">
+            <h3>Resume</h3>
+            <p>Download my latest resume</p>
+            <a href="{{ url_for('static', filename='resume/Rohit_Tirkey_Resume.pdf') }}"
+               download
+               class="contact-link">
+                Download Resume
+            </a>
+        </div>
+    </div>
+</section>
 
+<!-- FOOTER -->
 <footer>
     <p>© 2026 Rohit Tirkey</p>
 </footer>
